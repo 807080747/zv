@@ -1384,7 +1384,7 @@ CCTV女性时尚,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e9
 深圳都市,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708846.m3u8
 广东民生,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476669.m3u8
 港澳,#genre#
-
+翡翠台,https://cdn3.indevs.in/stream/tvb/fct/
 TVB 星河,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476993.m3u8
 TVBJ1 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709490.m3u8
 无线新闻台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476926.m3u8
