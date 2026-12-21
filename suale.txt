@@ -1422,6 +1422,131 @@ ZooMoo,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709447.m
 SUPER FREE,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709446.m3u8
 SUPER煲劇,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709491.m3u8
 
+
+凤凰中文,http://50.7.38.210:8072/phoenixtv_hd/playlist.m3u8
+凤凰资讯,http://50.7.38.210:8072/phoenixinfo_hd/playlist.m3u8
+凤凰香港,http://50.7.38.210:8072/hkphoenix_twn/playlist.m3u8
+TVB翡翠,http://50.7.38.210:8072/jade_twn/playlist.m3u8
+TVB明珠,http://50.7.38.210:8072/pearl_twn/playlist.m3u8
+TVB J2,http://50.7.38.210:8072/j2_twn/playlist.m3u8
+无线新闻,http://50.7.38.210:8072/inews_twn/playlist.m3u8
+HOY 78,http://50.7.38.210:8072/hoycaijing_twn/playlist.m3u8
+RTHK31,http://50.7.38.210:8072/rhk31_twn/playlist.m3u8
+RTHK32,http://50.7.38.210:8072/rhk32_twn/playlist.m3u8
+ViuTV,http://50.7.38.210:8072/viu1_twn/playlist.m3u8
+ViuTV Six,http://50.7.38.210:8072/viusix_twn/playlist.m3u8
+千禧经典,http://50.7.38.210:8072/Tvbclassic/playlist.m3u8
+娱乐新闻,http://50.7.38.210:8072/Tvbentertainment/playlist.m3u8
+Channel 5,http://50.7.38.210:8072/Channel5HD/playlist.m3u8
+Channel 8,http://50.7.38.210:8072/Channel8HD/playlist.m3u8
+Channel U,http://50.7.38.210:8072/ChannelU/playlist.m3u8
+Actor 翡翠,http://50.7.38.210:8072/Wlt/playlist.m3u8
+Actor 爱奇艺,http://50.7.38.210:8072/Qiyi/playlist.m3u8
+Actor 全佳,http://50.7.38.210:8072/Quanjia/playlist.m3u8
+Astro 欢喜,http://50.7.38.210:8072/Huahee/playlist.m3u8
+Astro AOD,http://50.7.38.210:8072/Aodhd/playlist.m3u8
+Astro AEC,http://50.7.38.210:8072/AEC/playlist.m3u8
+八度空间,http://50.7.38.210:8072/TV8/playlist.m3u8
+TV N,http://50.7.38.210:8072/TVN/playlist.m3u8
+ZEE TV,http://50.7.38.210:8072/Zeetvhd/playlist.m3u8
+民视,http://50.7.38.210:8072/ftvhd_taiwan/playlist.m3u8
+台视,http://50.7.38.210:8072/ttv_taiwan/playlist.m3u8
+华视,http://50.7.38.210:8072/ctshd_twn/playlist.m3u8
+中视,http://50.7.38.210:8072/zhongshihd_twn/playlist.m3u8
+公视,http://50.7.38.210:8072/ctv_taiwan/playlist.m3u8
+TVBS,http://50.7.38.210:8072/tvbs/playlist.m3u8
+TVBS新闻,http://50.7.38.210:8072/tvbs_n/playlist.m3u8
+台视新闻,http://50.7.38.210:8072/ttvnews_twn/playlist.m3u8
+中视新闻,http://50.7.38.210:8072/zhongshinews_twn/playlist.m3u8
+中视经典,http://50.7.38.210:8072/zhongshi_twn/playlist.m3u8
+中天综合,http://50.7.38.210:8072/ctizhonghe/playlist.m3u8
+中天新闻,http://50.7.38.210:8072/ctinews/playlist.m3u8
+民视新闻,http://50.7.38.210:8072/ftvnew_taiwan/playlist.m3u8
+东森新闻,http://50.7.38.210:8072/ettvnews/playlist.m3u8
+寰宇新闻,http://50.7.38.210:8072/huanyuxinwen_twn/playlist.m3u8
+三立新闻,http://50.7.38.210:8072/ctiasia_twn/playlist.m3u8
+年代新闻,http://50.7.38.210:8072/niandainews_twn/playlist.m3u8
+非凡新闻,http://50.7.38.210:8072/feifannews_twn/playlist.m3u8
+壹新闻,http://50.7.38.210:8072/yinews/playlist.m3u8
+探索动力,http://50.7.38.210:8072/discoveryhd_twn/playlist.m3u8
+探索亚洲,http://50.7.38.210:8072/discoverytwn_twn/playlist.m3u8
+动物星球,http://50.7.38.210:8072/animalplanet_twn/playlist.m3u8
+亚洲旅游,http://50.7.38.210:8072/asiatravel_twn/playlist.m3u8
+亚洲美食,http://50.7.38.210:8072/afc_twn/playlist.m3u8
+TLC,http://50.7.38.210:8072/tlc_twn/playlist.m3u8
+Global Trekker,http://50.7.38.210:8072/Natgeo/playlist.m3u8
+CI罪案侦缉,http://50.7.38.210:8072/ci_twn/playlist.m3u8
+BBC Earth,http://50.7.38.210:8072/bbcearth_twn/playlist.m3u8
+BBC lifestyle,http://50.7.38.210:8072/bbclifestyle_twn/playlist.m3u8
+Love Nature,http://50.7.38.210:8072/Natgeowild/playlist.m3u8
+HGTV,http://50.7.38.210:8072/HGTV/playlist.m3u8
+History,http://50.7.38.210:8072/History/playlist.m3u8
+Animax,http://50.7.38.210:8072/Animax/playlist.m3u8
+龙祥时代,http://50.7.38.210:8072/lungxiangtime_twn/playlist.m3u8
+美亚电影,http://50.7.38.210:8072/meiyamovie_twn/playlist.m3u8
+纬来电影,http://50.7.38.210:8072/videolandmovie/playlist.m3u8
+好莱坞电影,http://50.7.38.210:8072/hollywoodmovies_twn/playlist.m3u8
+东森电影,http://50.7.38.210:8072/ettvmovie/playlist.m3u8
+东森洋片,http://50.7.38.210:8072/ettvwestern/playlist.m3u8
+天映頻道,http://50.7.38.210:8072/Celestialindo/playlist.m3u8
+天映频道,http://50.7.38.210:8072/Celestial/playlist.m3u8
+天映经典,http://50.7.38.210:8072/Celestial2/playlist.m3u8
+amc电影,http://50.7.38.210:8072/starmoviesgold_twn/playlist.m3u8
+环球影棚,http://50.7.38.210:8072/WarnerTV/playlist.m3u8
+Thrill,http://50.7.38.210:8072/Thrill/playlist.m3u8
+BOO恐怖,http://50.7.38.210:8072/Boo/playlist.m3u8
+TVN Movie,http://50.7.38.210:8072/Tvnmovie/playlist.m3u8
+HBO,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8
+HBO Hits,http://50.7.38.210:8072/hbohits_twn/playlist.m3u8
+HBO 家庭,http://50.7.38.210:8072/fyi_twn/playlist.m3u8
+HBO 原创,http://50.7.38.210:8072/Hbosignature/playlist.m3u8
+AXN,http://50.7.38.210:8072/axn_twn/playlist.m3u8
+CINEMAX,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8
+中天娱乐,http://50.7.38.210:8072/ctient/playlist.m3u8
+TVBS欢乐,http://50.7.38.210:8072/tvbshuanle_twn/playlist.m3u8
+TVBS亚洲,http://50.7.38.210:8072/Tvbasia/playlist.m3u8
+民视第一,http://50.7.38.210:8072/lunghuajingdian_twn/playlist.m3u8
+民视台湾,http://50.7.38.210:8072/ftvtaiwan_twn/playlist.m3u8
+纬来日本,http://50.7.38.210:8072/videolandjapan/playlist.m3u8
+纬来体育,http://50.7.38.210:8072/videolandsport/playlist.m3u8
+爱尔达综合,http://50.7.38.210:8072/eltazonghe/playlist.m3u8
+爱尔达影剧,http://50.7.38.210:8072/eltayingju_twn/playlist.m3u8
+东森财经,http://50.7.38.210:8072/ettvcaijing_twn/playlist.m3u8
+东森综合,http://50.7.38.210:8072/ettvzhonghe/playlist.m3u8
+东森戏剧,http://50.7.38.210:8072/ettvdrama/playlist.m3u8
+八大第一,http://50.7.38.210:8072/badafirst/playlist.m3u8
+八大综合,http://50.7.38.210:8072/badazhonghe/playlist.m3u8
+八大戏剧,http://50.7.38.210:8072/badadrama/playlist.m3u8
+三立都会,http://50.7.38.210:8072/sanlidouhui_twn/playlist.m3u8
+三立综合,http://50.7.38.210:8072/sanlizhonghe/playlist.m3u8
+三立戏剧,http://50.7.38.210:8072/sanlixiju_twn/playlist.m3u8
+三立台湾,http://50.7.38.210:8072/sanlitaiwan/playlist.m3u8
+龙华洋片,http://50.7.38.210:8072/lunghuawestern_twn/playlist.m3u8
+龙华戏剧,http://50.7.38.210:8072/lunghuaxiju_twn/playlist.m3u8
+龙华偶像,http://50.7.38.210:8072/lunghuaidol_twn/playlist.m3u8
+靖天国际,http://50.7.38.210:8072/jingtianintl_twn/playlist.m3u8
+靖天卡通,http://50.7.38.210:8072/jingtiancartoon_twn/playlist.m3u8
+EYE TV旅游,http://50.7.38.210:8072/eyetvtravel_twn/playlist.m3u8
+EYE TV戏剧,http://50.7.38.210:8072/eyetvxiju_twn/playlist.m3u8
+ELTA影剧,http://50.7.38.210:8072/eltadrama_twn/playlist.m3u8
+高点綜合,http://50.7.38.210:8072/toptv_twn/playlist.m3u8
+华艺中文,http://50.7.38.210:8072/weishichinese_twn/playlist.m3u8
+时尚频道,http://50.7.38.210:8072/fashiontv_twn/playlist.m3u8
+MTV,http://50.7.38.210:8072/mtvhd_twn/playlist.m3u8
+大爱,http://50.7.38.210:8072/daai_twn/playlist.m3u8
+CN卡通,http://50.7.38.210:8072/momo1_twn/playlist.m3u8
+爱尔达体育1,http://50.7.38.210:8072/eltasport1_twn/playlist.m3u8
+爱尔达体育2,http://50.7.38.210:8072/eltasport2_twn/playlist.m3u8
+爱尔达体育3,http://50.7.38.210:8072/eltasport3_twn/playlist.m3u8
+爱尔达体育4,http://50.7.38.210:8072/natgeowild_twn/playlist.m3u8
+博斯高球1,http://50.7.38.210:8072/bosigolf1_twn/playlist.m3u8
+博斯高球2,http://50.7.38.210:8072/bosigolf2_twn/playlist.m3u8
+博斯运动1,http://50.7.38.210:8072/bosisport1_twn/playlist.m3u8
+博斯运动2,http://50.7.38.210:8072/bosisport2_twn/playlist.m3u8
+博斯网球,http://50.7.38.210:8072/bositennis_twn/playlist.m3u8
+ELEVENⅠ,http://50.7.38.210:8072/golfchannel_twn/playlist.m3u8
+WWE,http://50.7.38.210:8072/Wwe/playlist.m3u8
+
 馬來西亞,#genre#
 TV3 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476324.m3u8
 Astro RIA,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/605063.m3u8
