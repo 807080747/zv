@@ -583,6 +583,137 @@ CETV4SD,http://17782331118.top:8188/rtp/235.254.199.197:7980
 广东卫视SD,http://17782331118.top:8188/rtp/235.254.197.21:7980
 河南卫视SD,http://17782331118.top:8188/rtp/235.254.197.27:7980
 
+
+
+3143VIP ASIA,#genre#
+KABC,http://31.43.191.125:8080/live/restream/restream/154553.ts
+KCBS,http://31.43.191.125:8080/live/restream/restream/154834.ts
+KCAL,http://31.43.191.125:8080/live/restream/restream/154833.ts
+KTTV,http://31.43.191.125:8080/live/restream/restream/155433.ts
+KNBC,http://31.43.191.125:8080/live/restream/restream/156089.ts
+8 TV,http://31.43.191.125:8080/restream/restream/34619
+CHANNEL NEWS ASIA,http://31.43.191.125:8080/restream/restream/34782
+CHANNEL 5,http://31.43.191.125:8080/restream/restream/34776
+CHANNEL 8,http://31.43.191.125:8080/restream/restream/34775
+CHANNEL U,http://31.43.191.125:8080/restream/restream/34774
+HUB SPORT 1,http://31.43.191.125:8080/restream/restream/34778
+HUB SPORT 2,http://31.43.191.125:8080/restream/restream/34777
+凤凰资讯,http://31.43.191.125:8080/restream/restream/34641
+凤凰中文,http://31.43.191.125:8080/restream/restream/34629
+TVB E-NEWS,http://31.43.191.125:8080/restream/restream/34660
+TVB 星河,http://31.43.191.125:8080/restream/restream/34560
+TVB 经典台,http://31.43.191.125:8080/restream/restream/34555
+TVBJ,http://31.43.191.125:8080/restream/restream/34558
+ABC AUSTRALIA,http://31.43.191.125:8080/restream/restream/34583
+AFN,http://31.43.191.125:8080/restream/restream/34602
+ALJAZEERA,http://31.43.191.125:8080/restream/restream/34680
+ANIMAL PLANET,http://31.43.191.125:8080/restream/restream/34589
+ASTRO AEC,http://31.43.191.125:8080/restream/restream/34556
+ASTRO AOD 311,http://31.43.191.125:8080/restream/restream/34651
+ASTRO AOD 352,http://31.43.191.125:8080/restream/restream/34564
+ASTRO AOD 353,http://31.43.191.125:8080/restream/restream/34565
+ASTRO AOD 354,http://31.43.191.125:8080/restream/restream/34566
+ASTRO ARENA,http://31.43.191.125:8080/restream/restream/34608
+ASTRO ARENA 2,http://31.43.191.125:8080/restream/restream/34649
+ASTRO AURA,http://31.43.191.125:8080/restream/restream/34628
+ASTRO AWANI,http://31.43.191.125:8080/restream/restream/34574
+ASTRO CELESTIAL MOVIES,http://31.43.191.125:8080/restream/restream/34557
+ASTRO CERIA,http://31.43.191.125:8080/restream/restream/34590
+ASTRO CITRA,http://31.43.191.125:8080/restream/restream/34538
+ASTRO CRICKET,http://31.43.191.125:8080/restream/restream/34615
+ASTRO IQIYI,http://31.43.191.125:8080/restream/restream/34553
+ASTRO OASIS,http://31.43.191.125:8080/restream/restream/34543
+ASTRO ONE,http://31.43.191.125:8080/restream/restream/34568
+ASTRO PRIMA,http://31.43.191.125:8080/restream/restream/34542
+ASTRO RANIA,http://31.43.191.125:8080/restream/restream/34627
+ASTRO RIA,http://31.43.191.125:8080/restream/restream/34617
+ASTRO RUGBY PASS TV,http://31.43.191.125:8080/restream/restream/34614
+ASTRO SUPERSPORT 1,http://31.43.191.125:8080/restream/restream/34535
+ASTRO SUPERSPORT 2,http://31.43.191.125:8080/restream/restream/34534
+ASTRO SUPERSPORT 3,http://31.43.191.125:8080/restream/restream/34533
+ASTRO SUPERSPORT 4,http://31.43.191.125:8080/restream/restream/34531
+ASTRO SUPERSPORT 5,http://31.43.191.125:8080/restream/restream/34532
+ASTRO WARNA,http://31.43.191.125:8080/restream/restream/34544
+AXN,http://31.43.191.125:8080/restream/restream/34597
+BABY TV,http://31.43.191.125:8080/restream/restream/34633
+BBC EARTH,http://31.43.191.125:8080/restream/restream/34622
+BBC LIFESTYLE,http://31.43.191.125:8080/restream/restream/34623
+BBC NEWS,http://31.43.191.125:8080/restream/restream/34578
+BBC World News,http://31.43.191.125:8080/restream/restream/34675
+BEIN SPORTS,http://31.43.191.125:8080/restream/restream/34610
+BEIN SPORTS 2,http://31.43.191.125:8080/restream/restream/34648
+BEIN SPORTS 3,http://31.43.191.125:8080/restream/restream/34632
+Beinsport 3,http://31.43.191.125:8080/restream/restream/34677
+BLOOMBERG TV,http://31.43.191.125:8080/restream/restream/34582
+BOOMERANG,http://31.43.191.125:8080/restream/restream/34624
+CARTOON NETWORK,http://31.43.191.125:8080/restream/restream/34594
+CBEEBIES,http://31.43.191.125:8080/restream/restream/34645
+CCM,http://31.43.191.125:8080/restream/restream/34562
+CCTV 4,http://31.43.191.125:8080/restream/restream/34563
+CELESTIAL MOVIES,http://31.43.191.125:8080/restream/restream/34674
+CGTN,http://31.43.191.125:8080/restream/restream/34576
+CINEMA WORLD,http://31.43.191.125:8080/restream/restream/34625
+CINEMAX,http://31.43.191.125:8080/restream/restream/34572
+CNA,http://31.43.191.125:8080/restream/restream/34580
+CNBC,http://31.43.191.125:8080/live/restream/restream/5426.ts
+CNBC,http://31.43.191.125:8080/restream/restream/34581
+CNBC,http://31.43.191.125:8080/restream/restream/34844
+CNN,http://31.43.191.125:8080/live/restream/restream/154946.ts
+CNN,http://31.43.191.125:8080/restream/restream/34577
+CNN,http://31.43.191.125:8080/live/restream/restream/154948.ts
+CNN International,http://31.43.191.125:8080/restream/restream/34673
+COMEDY CENTRAL,http://31.43.191.125:8080/restream/restream/34606
+CRIME INVESTIGATION,http://31.43.191.125:8080/restream/restream/34634
+DISCOVERY CHANEL,http://31.43.191.125:8080/restream/restream/34586
+DISCOVERY SCIENCE,http://31.43.191.125:8080/restream/restream/34587
+DISNEY CHANNEL,http://31.43.191.125:8080/restream/restream/34593
+DISNEY JR,http://31.43.191.125:8080/restream/restream/34592
+DISNEY XD,http://31.43.191.125:8080/restream/restream/34591
+DMAX,http://31.43.191.125:8080/restream/restream/34605
+EGG Network,http://31.43.191.125:8080/restream/restream/34652
+EUROSPORT,http://31.43.191.125:8080/restream/restream/34611
+FOOD NETWORK,http://31.43.191.125:8080/restream/restream/34601
+FOX SPORTS 2,http://31.43.191.125:8080/restream/restream/34609
+FRANCE24,http://31.43.191.125:8080/restream/restream/34679
+FRANCE 24,http://31.43.191.125:8080/restream/restream/34640
+GNIX SPORTS,http://31.43.191.125:8080/restream/restream/34671
+GOLF CHANNEL,http://31.43.191.125:8080/restream/restream/34613
+HBO,http://31.43.191.125:8080/restream/restream/34571
+HBO HITS,http://31.43.191.125:8080/restream/restream/34540
+HBO SIGNATURE,http://31.43.191.125:8080/restream/restream/34647
+HGTV,http://31.43.191.125:8080/restream/restream/34604
+HISTORY,http://31.43.191.125:8080/restream/restream/34588
+HITS,http://31.43.191.125:8080/restream/restream/34599
+HITS MOVIES,http://31.43.191.125:8080/restream/restream/34570
+K PLUS,http://31.43.191.125:8080/restream/restream/34669
+KBS WORLD,http://31.43.191.125:8080/restream/restream/34567
+KIX,http://31.43.191.125:8080/restream/restream/34598
+LIFETIME,http://31.43.191.125:8080/restream/restream/34635
+MTV,http://31.43.191.125:8080/restream/restream/34607
+NAT GEO ASIA,http://31.43.191.125:8080/restream/restream/34667
+NAT GEO WILD,http://31.43.191.125:8080/restream/restream/34584
+National Geographic,http://31.43.191.125:8080/restream/restream/34585
+NICK JR,http://31.43.191.125:8080/restream/restream/34596
+NICKELODEON,http://31.43.191.125:8080/restream/restream/34595
+Nickledeon,http://31.43.191.125:8080/restream/restream/34666
+PARAMOUNT,http://31.43.191.125:8080/restream/restream/34626
+Prime time,http://31.43.191.125:8080/restream/restream/34682
+PRIMETIME,http://31.43.191.125:8080/restream/restream/34637
+SHOWCASE MOVIES,http://31.43.191.125:8080/restream/restream/34639
+SKY NEWS,http://31.43.191.125:8080/restream/restream/34579
+SPOTV,http://31.43.191.125:8080/restream/restream/34638
+SPOTV2,http://31.43.191.125:8080/restream/restream/34663
+TLC,http://31.43.191.125:8080/restream/restream/34600
+TVN,http://31.43.191.125:8080/restream/restream/34569
+TVN MOVIES,http://31.43.191.125:8080/restream/restream/34573
+Usee sports 1,http://31.43.191.125:8080/restream/restream/34657
+Usee sports 2,http://31.43.191.125:8080/restream/restream/34656
+WARNER TV,http://31.43.191.125:8080/restream/restream/34603
+WWE,http://31.43.191.125:8080/restream/restream/34612
+
+
+
+
 其他,#genre#
 大灣區衛視,http://173.208.234.146/live/nfws.m3u8
 廣東珠江,http://173.208.234.146/live/gdzj.m3u8
