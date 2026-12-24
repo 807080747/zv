@@ -412,7 +412,11 @@ Astro AEC,https://cdn3.indevs.in/stream/live/aec/
 Astro 爱奇艺,https://cdn3.indevs.in/stream/live/iqiyi/
 Astro 欢喜台,https://cdn3.indevs.in/stream/live/hxt/
 东森超视http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
-
+Astro QJ,http://167.88.62.43:64004/0.ts
+美食星球,http://167.88.62.43:64017/0.ts
+非凡新闻,http://167.88.62.43:64018/0.ts
+新時代電視1台,http://167.88.62.43:64026/0.ts
+新時代電視2台,http://167.88.62.43:64022/0.ts
 3143VIP ASIA,#genre#
 KABC,http://31.43.191.125:8080/live/restream/restream/154553.ts
 KCBS,http://31.43.191.125:8080/live/restream/restream/154834.ts
