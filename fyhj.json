@@ -1,32 +1,33 @@
-{
-  "urls": [
+
+[
     {
-      "url": "https://cnb.cool/wolf2025/tvbox/-/git/raw/main/%E7%88%B1%E4%BC%98%E8%85%BE/%E7%88%B1%E4%BC%98%E8%85%BE.json",
-      "name": "锋云科技线路"
+        "type": 0,
+        "url": "https://cnb.cool/wolf2025/tvbox/-/git/raw/main/%E7%88%B1%E4%BC%98%E8%85%BE/%E7%88%B1%E4%BC%98%E8%85%BE.json",
+        "name": "锋云科技线路"
     },
     {
-      "url": "https://cnb.cool/qixingzhijiao/tvbox/-/git/raw/main/xpg01.json",
-      "name": "小苹果线路"
+        "type": 0,
+        "url": "https://cnb.cool/qixingzhijiao/tvbox/-/git/raw/main/xpg01.json",
+        "name": "小苹果线路"
     },
     {
-      "url": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/MG.json",
-      "name": "魔盒线路"
+        "type": 0,
+        "url": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/MG.json",
+        "name": "魔盒线路"
     },
     {
-      "url": "https://cnb.cool/wuyueshimao/tvbox-src2/-/git/raw/main/tvbox.json",
-      "name": "src2线路"
+        "type": 0,
+        "url": "https://cnb.cool/wuyueshimao/tvbox-src2/-/git/raw/main/tvbox.json",
+        "name": "src2线路"
     },
     {
-      "url": "",
-      "name": "线路"
+        "type": 0,
+        "url": "https://9280.kstore.vip/aiwex.json",
+        "name": "王小二线路"
     },
     {
-      "url": "",
-      "name": "线路"
-    },
-    {
-      "url": "https://9280.kstore.vip/aiwex.json",
-      "name": "王小二线路"
+        "type": 1,
+        "url": "https://gh-proxy.org/https://raw.githubusercontent.com/807080747/iptv-txt-conve/refs/heads/main/live.txt",
+        "name": "独立直播订阅"
     }
-  ]
-}
+]
