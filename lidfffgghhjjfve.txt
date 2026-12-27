@@ -4,7 +4,7 @@
     {
       "name": "📺我的直播",
       "type": 0,
-      "url": "https://cnb.cool/kingmax1688/iptv/-/git/raw/main/output/iptv.txt",
+      "url": "http://88.is-great.org/8/i/24852.txt",
       "playerType": 1,
       "ua": "okhttp/3.12.13"
     }
